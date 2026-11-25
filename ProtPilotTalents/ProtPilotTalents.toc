@@ -1,0 +1,7 @@
+## Interface: 16001, 160001
+## Title: ProtPilot Talents
+## Notes: A saved talent roadmap on the WoW Forever talent window.
+## Version: 0.2.0
+## SavedVariablesPerCharacter: ProtPilotTalentsDB
+Presets.lua
+ProtPilotTalents.lua
